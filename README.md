@@ -94,17 +94,17 @@ app/src/main/java/com/rakha/catatanku123/
 ### 1. Register & Login Akun
 |                 Halaman Register                  |                  Halaman Login                  |
 |:-------------------------------------------------:|:-----------------------------------------------:|
-| ![Dashboard Daftar](docs/Dashboard%20Daftar.jepg) | ![Dashboard Login](docs/Dashboard%20Login.jepg) |
+| ![Dashboard Daftar](docs/Dashboard%20Daftar.jpeg) | ![Dashboard Login](docs/Dashboard%20Login.jpeg) |
 
 ### 2. Manajemen Catatan (Akun 1)
 |                 Dashboard Utama                 |            Form Tambah Catatan            |                          Dashboard Setelah Menambah Catatan                           |
 |:-----------------------------------------------:|:-----------------------------------------:|:-------------------------------------------------------------------------------------:|
-| ![Dashboard Utama](docs/Dashboard%20Utama.jepg) | ![Form Catatan](docs/Form%20Catatan.jepg) | ![Dashboard After Menambahkan Note](docs/Dashboard%20After%20Menambahkan%20Note.jepg) |
+| ![Dashboard Utama](docs/Dashboard%20Utama.jpeg) | ![Form Catatan](docs/Form%20Catatan.jpeg) | ![Dashboard After Menambahkan Note](docs/Dashboard%20After%20Menambahkan%20Note.jpeg) |
 
 ### 3. Isolasi Data Antar-Akun (Akun 2)
 |                           Login Akun 2                            |                      Dashboard Utama Akun 2                       |
 |:-----------------------------------------------------------------:|:-----------------------------------------------------------------:|
-| ![Dashboard Login Akun 2](docs/Dashboard%20Login%20Akun%202.jepg) | ![Dashboard Utama Akun 2](docs/Dashboard%20Utama%20Akun%202.jepg) |
+| ![Dashboard Login Akun 2](docs/Dashboard%20Login%20Akun%202.jpeg) | ![Dashboard Utama Akun 2](docs/Dashboard%20Utama%20Akun%202.jpeg) |
 
 ### 4. Verifikasi Database & Keamanan Endpoint
 | Database Akun 1 | Database Akun 2 | Proteksi Endpoint Tanpa JWT |
