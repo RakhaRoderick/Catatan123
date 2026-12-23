@@ -92,19 +92,19 @@ app/src/main/java/com/rakha/catatanku123/
 ## Screenshot Demo
 
 ### 1. Register & Login Akun
-| Halaman Register | Halaman Login |
-| :---: | :---: |
-| ![Dashboard Daftar](docs/Dashboard%20Daftar.png) | ![Dashboard Login](docs/Dashboard%20Login.png) |
+|                 Halaman Register                  |                  Halaman Login                  |
+|:-------------------------------------------------:|:-----------------------------------------------:|
+| ![Dashboard Daftar](docs/Dashboard%20Daftar.jepg) | ![Dashboard Login](docs/Dashboard%20Login.jepg) |
 
 ### 2. Manajemen Catatan (Akun 1)
-| Dashboard Utama | Form Tambah Catatan | Dashboard Setelah Menambah Catatan |
-| :---: | :---: | :---: |
-| ![Dashboard Utama](docs/Dashboard%20Utama.png) | ![Form Catatan](docs/Form%20Catatan.png) | ![Dashboard After Menambahkan Note](docs/Dashboard%20After%20Menambahkan%20Note.png) |
+|                 Dashboard Utama                 |            Form Tambah Catatan            |                          Dashboard Setelah Menambah Catatan                           |
+|:-----------------------------------------------:|:-----------------------------------------:|:-------------------------------------------------------------------------------------:|
+| ![Dashboard Utama](docs/Dashboard%20Utama.jepg) | ![Form Catatan](docs/Form%20Catatan.jepg) | ![Dashboard After Menambahkan Note](docs/Dashboard%20After%20Menambahkan%20Note.jepg) |
 
 ### 3. Isolasi Data Antar-Akun (Akun 2)
-| Login Akun 2 | Dashboard Utama Akun 2 |
-| :---: | :---: |
-| ![Dashboard Login Akun 2](docs/Dashboard%20Login%20Akun%202.png) | ![Dashboard Utama Akun 2](docs/Dashboard%20Utama%20Akun%202.png) |
+|                           Login Akun 2                            |                      Dashboard Utama Akun 2                       |
+|:-----------------------------------------------------------------:|:-----------------------------------------------------------------:|
+| ![Dashboard Login Akun 2](docs/Dashboard%20Login%20Akun%202.jepg) | ![Dashboard Utama Akun 2](docs/Dashboard%20Utama%20Akun%202.jepg) |
 
 ### 4. Verifikasi Database & Keamanan Endpoint
 | Database Akun 1 | Database Akun 2 | Proteksi Endpoint Tanpa JWT |
